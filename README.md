@@ -2,7 +2,7 @@
 ## Random Info:  
 Is vibecoding slop games too hard? Well, this website solves ALL your issues with that!!!  
 Now you might be wondering, how exactly this solves them? Soon you'll know (keep reading)!   
-Made for [Hack Club Phantom](https://phantom.hackclub.com)  
+Made for [Hack Club Phantom](https://phantom.hackclub.com/?ref=JBvdh)  
 Please wait patiently when downloading the local AI model for the first time. The browser tab might freeze when generating content.  
 
 ## Features:  
